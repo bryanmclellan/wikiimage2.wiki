@@ -10,4 +10,4 @@ wiki/images/Documentation_ScreenshotMainTab.png
 ![](wiki/images/Documentation_ScreenshotMainTab.png)
 
 ../devWikiImage/wiki/images/Documentation_ScreenshotMainTab.png
-![](../devWikiImage/wiki/images/Documentation_ScreenshotMainTab.png)
+![](../wikiimage2/wiki/images/Documentation_ScreenshotMainTab.png)
